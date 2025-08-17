@@ -67,3 +67,7 @@ win32:{
 mac:{
     ICON += icon.icns
 }
+unix:!mac:{
+    # Linux/Ubuntu設定
+    TARGET = AsahikawaProcon-Server
+}

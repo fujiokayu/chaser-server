@@ -8,3 +8,13 @@ src/.qtc_clangd/*
 /src/debug/
 /src/release/
 log*.txt
+AnimationTime.ini
+
+# Qt build files
+*.o
+moc_*
+ui_*.h
+qrc_*.cpp
+*.stash
+*.app/
+.qmake.stash
